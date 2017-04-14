@@ -1,1 +1,1 @@
-- [test](https://github.com/simpleowen/iweather/wiki)
+- [test](newpage)
